@@ -29,12 +29,19 @@
  -->
  <div align="center">
    
-# โลกมันกว้าง การได้พบกัน ก็นับเป็นเรื่องที่น่ายินดี
+# สิ่งที่เคยชอบปีที่แล้ว ปีนี้อาจจะไม่ชอบแล้วก็ได้
+เหนื่อยแล้วคับ อย่าเจอกันอีกเลย 🙏
 
 </div>
 
 <div align="center">  
+  
   <img alt="image" height="600px" src="https://github.com/user-attachments/assets/da4f4d1c-3913-4312-9484-5d46d0f9ee87" />
+<!-- <img width="1247" height="1252" alt="มีม" src="https://github.com/user-attachments/assets/a8c09a1f-fd2d-41d8-8e82-f59c810d208b" /> -->
+
+
+
+
 
 </div>
 
