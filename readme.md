@@ -26,18 +26,21 @@
  ⠈⣇⠀⠀⠀   ⣧⠀ ⠀⠀⠀⠀  ⠀⡏⠀⢦⠀⠀⠀⠸⡆
  ⠀⢹⡀⠀⠀⠀⢸⠀   ⠀⠀⠀⠀  ⢸⠇⠀⠘⢧⡀⠀⣸⠃
  ⠀⠀⢳⠀⠀⠀⢸⡆   ⠀⠀⠀⠀  ⢸⠀  ⠀⣼⠙
+
+ # ในบรรดาคนที่ฉันทำหล่นหาย
+ฉันคิดถึงตัวเองมากที่สุด ❤️
  -->
  <div align="center">
    
-# ในบรรดาคนที่ฉันทำหล่นหาย
-ฉันคิดถึงตัวเองมากที่สุด ❤️
+# ซอยข่อยแน
 
 </div>
 
 <div align="center">  
   
 <!--  <img alt="image" height="600px" src="https://github.com/user-attachments/assets/da4f4d1c-3913-4312-9484-5d46d0f9ee87" /> -->
- <img width="1247" height="1252" alt="มีม" src="https://pbs.twimg.com/media/FziAwRFWYAMLJmO?format=jpg&name=large" />
+ <!--   <img width="1247" height="1252" alt="มีม" src="https://pbs.twimg.com/media/FziAwRFWYAMLJmO?format=jpg&name=large" /> -->
+![ขอโทษ](https://github.com/user-attachments/assets/a0077e9b-4c85-4040-be2e-ac9210a73b94)
 
 
 
